@@ -1,0 +1,9 @@
+@if (control.touched && control.invalid) {
+<div class="invalid-feedback">
+    @if (control.errors?.['required']) {
+    <div>{{ label }} is required</div>
+    } @if (control.errors?.['zod']) {
+    <!-- <div>{{ control.errors['zod'].message }}</div> -->
+    }
+</div>
+}

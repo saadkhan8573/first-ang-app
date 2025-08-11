@@ -1,0 +1,5 @@
+<div class="form-group">
+    <label [for]="id">{{ label }}</label>
+    <input [type]="type" [id]="id" [formControl]="control" [placeholder]="placeholder" class="form-control"
+        [class.is-invalid]="control.touched && control.invalid">
+</div>
